@@ -1,4 +1,6 @@
-✨ What's New (Latest Release)
+# Unofficial TWRP recovery for LAVA PLAY ULTRA
+
+## ✨ What's New (Latest Release)
 
 • 🔓 Decryption Fixed: Internal storage (/data) now decrypts properly on Android 15.
 • ⚡ Fastbootd Fixed: Flash GSI and dynamic partitions smoothly from a PC.
@@ -6,7 +8,7 @@
 • 📦 ADB Sideload Fixed: Resolved issues when flashing custom ROMs and ZIP packages.
 • 🧹 Tree Cleanup: Removed legacy dependencies for cleaner builds and better stability.
 
-✅ Feature Status
+## ✅ Feature Status
 
 
 Feature	Status	Notes
@@ -26,14 +28,14 @@ Partition Backups
 	✅	NVRAM, NVDATA, PROINFO, NVCFG
 
 
-⚠️ Important Notes Before Flashing
+## ⚠️ Important Notes Before Flashing
 
 [!IMPORTANT]
 Stock Firmware Base: Tested on Android 15 stock. Flash this recovery on top of an Android 15 stock base.
 [!TIP]
 Decryption Setup: Remove your lockscreen PIN, pattern, or password before booting into TWRP to decrypt internal storage. If you upgrade your Android version later, wipe /metadata and format /data to re-enable decryption.
 
-💻 Manual GSI Flashing (Terminal Fallback)
+## 💻 Manual GSI Flashing (Terminal Fallback)
 
 If direct GSI installation fails through the TWRP interface, open Advanced > Terminal and run:
 bash
@@ -41,7 +43,7 @@ flash_gsi /external_sd/lineageos23_arm64_ab.img
 Use code with caution.
 (General usage: flash_gsi [PATH_TO_YOUR_GSI_IMAGE] — replace the path with your actual .img file location).
 
-📋 Device Specifications
+## 📋 Device Specifications
 
 
 Component	Specification
@@ -59,7 +61,7 @@ Stock OS
 	Android 15 (VNDK 14)
 
 
-🛠️ Building From Source
+## 🛠️ Building From Source
 
 [!NOTE]
 This device tree is tailored specifically for the Lava Play Ultra 5G (LXX521 / MT6878). Adapt partition layouts, kernel headers, and vendor dependencies before porting to other devices.
